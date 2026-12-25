@@ -14,11 +14,11 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.upendhra.empportal.model.Employee;
 import com.upendhra.empportal.repo.EmployeeRepo;
-
 @CrossOrigin(origins = {
 	    "http://localhost:5173",
-	    "https://employeemanagementfrontendds.onrender.com/"
-	})@RestController
+	    "https://employeemanagementfrontendds.onrender.com"
+	})
+@RestController
 public class EmpprotalController {
 	
 	@Autowired
